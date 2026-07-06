@@ -1,0 +1,63 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# AWS
+.aws/
+*.pem
+*.key
+credentials
+config
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# SageMaker generated files
+model.tar.gz
+*.tar.gz
+
+# Output files
+output/
+generated/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python version
+.python-version

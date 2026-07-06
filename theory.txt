@@ -1,0 +1,19 @@
+-----AWS Lambda------
+AWS Lambda is a service from AWS that lets you run your code without setting up or managing a server. You upload your code, and Lambda runs it automatically whenever some event happens, like a file being uploaded or a user making a request. It also automatically handles more users when needed, and you only pay for the time your code runs.
+For example, when a user sends a request to an API like GET /weather?city=Delhi, the API Gateway triggers an AWS Lambda function. The Lambda function processes the request, gets the weather data, and returns the response to the user. It runs only when the API is called, so you don't need to manage a server.
+
+----Amazon S3------
+Amazon S3 (Simple Storage Service) is a cloud storage service provided by AWS that lets you store and retrieve files over the internet. You can use it to save images, videos, documents, backups, or application data without managing your own storage servers. It is highly secure, scalable, and durable, making it suitable for both small and large applications.
+
+
+----Amazon SageMaker------
+AWS SageMaker is a cloud service from AWS that helps developers and data scientists build, train, and deploy machine learning (ML) models easily. It provides ready-to-use tools and infrastructure, so you don't need to set up or manage servers. With SageMaker, you can quickly create AI applications such as image recognition, text generation, and prediction systems.
+
+-----Amazon SageMaker Endpoint------
+A SageMaker endpoint is a deployed API that hosts your machine learning model so it can make predictions. Once your model is deployed to an endpoint, applications can send input (such as text or images) to it and receive predictions in real time. In simple terms, an endpoint is the live address where your deployed model is available for use.
+
+-----Difference between Lambda and SageMaker------
+AWS Lambda is used to run code automatically in response to events without managing servers, making it ideal for APIs, automation, and backend tasks. AWS SageMaker, on the other hand, is designed specifically for building, training, and deploying machine learning models. In simple terms, Lambda runs your application code, while SageMaker creates and serves AI/ML models.
+Example: A user uploads an image.
+Lambda receives the request and executes your application code.
+If the application needs AI (e.g., image classification), Lambda calls a model deployed on SageMaker to get the prediction and returns the result.
