@@ -17,3 +17,40 @@ AWS Lambda is used to run code automatically in response to events without manag
 Example: A user uploads an image.
 Lambda receives the request and executes your application code.
 If the application needs AI (e.g., image classification), Lambda calls a model deployed on SageMaker to get the prediction and returns the result.
+
+-----------One-shot prompting--------
+One-shot prompting is a technique where you give the AI one example of the task before asking it to perform a similar task. The example helps the AI understand the expected format, style, or type of answer, leading to more accurate and consistent responses.
+prompt = """
+Translate the following English sentence into French.
+
+Example:
+English: Good morning
+French: Bonjour
+
+Now translate:
+English: Thank you
+French:
+"""
+
+------Few-Shot Prompting------
+Few-shot prompting is a technique where you provide the AI with a few examples (usually 2–5) before giving the actual task. By learning from multiple examples, the AI better understands patterns and produces more reliable and accurate results, especially for more complex tasks.
+
+prompt = """
+Translate the following English sentences into French.
+
+Example 1:
+English: Good morning
+French: Bonjour
+
+Example 2:
+English: Thank you
+French: Merci
+
+Example 3:
+English: How are you?
+French: Comment allez-vous ?
+
+Now translate:
+English: See you tomorrow
+French:
+"""
